@@ -2,6 +2,14 @@
 
 A portfolio balance calculation service built with FastAPI that calculates the total value of cryptocurrency portfolios in various fiat currencies.
 
+
+## NOTE
+
+API is deployed in free tier Render so it will take about a minute to start and be usable
+on the provided domain. After first use it will have no delays, for about 15 minutes until its
+inactive again.
+
+
 ## Prerequisites
 
 - Python 3.13 or higher
@@ -20,7 +28,9 @@ A portfolio balance calculation service built with FastAPI that calculates the t
    make install
    ```
 
-3. Start the development server:
+3. Create .env file with Buda API URL as variable `BUDA_API_URL`
+
+4. Start the development server:
    ```bash
    make run-dev
    ```
