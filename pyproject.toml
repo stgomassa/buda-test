@@ -1,0 +1,12 @@
+[project]
+name = "buda-test"
+version = "0.1.0"
+description = "Software Engineer Buda.com test"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi[standard]>=0.117.1",
+    "loguru>=0.7.3",
+    "make>=0.1.6.post2",
+    "requests>=2.32.5",
+]
